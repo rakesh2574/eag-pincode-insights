@@ -1,0 +1,11 @@
+# MCP server + agent
+mcp>=1.0
+openai>=1.40
+python-dotenv>=1.0
+requests>=2.31
+
+# Prefab UI — the generative UI framework (note: PyPI name is `prefab-ui`)
+prefab-ui>=0.19
+
+# Web launcher (optional — only needed for `python launcher.py`)
+flask>=3.0

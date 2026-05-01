@@ -1,0 +1,30 @@
+# Environment
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Reports (sandboxed CRUD output) — keep folder marker only
+reports/*
+!reports/.gitkeep
+
+# Generated dashboards
+prefab_ui/*.html
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.swp
