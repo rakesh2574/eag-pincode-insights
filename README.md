@@ -133,8 +133,8 @@ renderer (no CDN dependency).
 
 ## Screenshot
 
-> _Place a screenshot here after recording your demo:_
-> `docs/dashboard.png`
+<img width="1268" height="679" alt="image" src="https://github.com/user-attachments/assets/acdb4ba5-8158-4604-98aa-51b4d7e19eaa" />
+
 
 ## Troubleshooting
 
